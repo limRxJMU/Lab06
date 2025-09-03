@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Welcome to My Web Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+    body { font-family: Georgia, "Times New Roman", serif; line-height: 1.4; margin: 16px; }
+    nav ul { padding-left: 20px; }
+    figure { display: inline-block; margin: 0; }
+    img { max-width: 200px; height: auto; }
+    figcaption { margin-left: 40px; font-size: 0.9em; margin-top: 4px; }
+    table { border-collapse: collapse; margin-top: 8px; }
+    th, td { padding: 2px 8px; text-align: left; }
+    pre { background: none; padding: 0; font-family: monospace; }
+    blockquote { margin-left: 32px; font-style: italic; }
+    footer p { margin: 4px 0; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Welcome to My Web Portfolio</h1>
+    <p>Learning HTML step-by-step</p>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="#about">About Me</a></li>
+      <li><a href="#basics">Web Development Basics</a></li>
+      <li><a href="#sample">Sample Code</a></li>
+      <li><a href="#schedule">Weekly Schedule</a></li>
+      <li><a href="#lab">Lab Details</a></li>
+      <li><a href="#contact">Contact Me</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <section id="about">
+      <h2>About Me</h2>
+      <figure>
+        <img src="https://img.freepik.com/premium-vector/print_1150217-428.jpg" alt="Cartoon avatar illustration of a smiling student">
+        <figcaption>This is a figure element with an image and caption.</figcaption>
+      </figure>
+      <p>I love web development!</p>
+      <p>It allows me to build cool things with just code.</p>
+      <p>HTML uses tags like &lt;div&gt; and &lt;section&gt; to organize content.</p>
+    </section>
+
+    <section id="basics">
+      <h2>Web Development Basics</h2>
+      <p>HTML stands for Hyper Text Markup Language. It structures content using tags like <code>&lt;h1&gt;</code>, <code>&lt;p&gt;</code>, and <code>&lt;img&gt;</code>.</p>
+    </section>
+
+    <section id="sample">
+      <h2>Sample Code</h2>
+      <pre><code>function hello() {
+  console.log("Hello, world!");
+}</code></pre>
+      <blockquote>
+        "Web development is like magic — except it’s real and you can learn it."
+      </blockquote>
+    </section>
+
+    <section id="schedule">
+      <h2>Weekly Schedule</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Day</th>
+            <th>Activity</th>
+            <th>Time</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Monday</td><td>Lecture</td><td>10:00 AM</td></tr>
+          <tr><td>Wednesday</td><td>Lab</td><td>2:00 PM</td></tr>
+          <tr><td>Friday</td><td>Project Work</td><td>1:00 PM</td></tr>
+        </tbody>
+        <tfoot>
+          <tr><td colspan="3">© 2025 Ronald - All rights reserved</td></tr>
+        </tfoot>
+      </table>
+    </section>
+
+    <section id="lab">
+      <h2>Lab Details</h2>
+      <p>Lab sessions take place every Wednesday in EnGeo2203 at 2:00 PM. Attendance is required.</p>
+    </section>
+
+    <section id="contact" aria-labelledby="contact-heading">
+      <h2 id="contact-heading">Contact Me</h2>
+
+      <form action="#" method="post" novalidate>
+        <p><em>All fields labeled are using correct HTML5 form semantics.</em></p>
+
+        <div>
+          <label for="name">Name</label><br>
+          <input type="text" id="name" name="name" placeholder="Your full name" required>
+        </div>
+
+        <div>
+          <label for="email">Email</label><br>
+          <input type="email" id="email" name="email" placeholder="name@dukes.jmu.edu" required>
+        </div>
+
+        <div>
+          <label for="favcolor">Favorite Color</label><br>
+          <input type="color" id="favcolor" name="favorite_color" value="#4f46e5">
+        </div>
+
+        <div>
+          <label for="birthday">Birthday</label><br>
+          <input type="date" id="birthday" name="birthday">
+        </div>
+
+        <fieldset>
+          <legend>Are you enjoying this lab?</legend>
+          <label><input type="radio" name="lab_enjoyment" value="yes" required> Yes</label>
+          <label><input type="radio" name="lab_enjoyment" value="no"> No</label>
+        </fieldset>
+
+        <div>
+          <label for="course">Course</label><br>
+          <select id="course" name="course" required>
+            <option value="" selected disabled>Select your course</option>
+            <option value="IT301">IT 301</option>
+            <option value="IT311">IT 311</option>
+            <option value="IT340">IT 340</option>
+            <option value="GEOG350">GEOG 350</option>
+          </select>
+        </div>
+
+        <div>
+          <label for="feedback">Any feedback?</label><br>
+          <textarea id="feedback" name="feedback" rows="5" placeholder="Share comments or suggestions…"></textarea>
+        </div>
+
+        <div>
+          <button type="submit">Submit</button>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>Made with ♥ and HTML.</p>
+    <p>© 2025 Ronald. All rights reserved.</p>
+    <p>Last updated: August 26, 2025</p>
+  </footer>
+</body>
+</html>
